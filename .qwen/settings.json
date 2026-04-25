@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose *)",
+      "Bash(ls *)",
+      "Bash(docker logs *)",
+      "Bash(npm run *)",
+      "Bash(timeout *)",
+      "Bash(docker exec *)"
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "repos": [
+    {
+      "repoId": "sootio",
+      "rootPath": "/home/ubuntu/sootio-stremio-addon",
+      "ignore": [
+        "**/node_modules/**",
+        "**/dist/**",
+        "**/.next/**",
+        "**/build/**",
+        "**/.git/**",
+        "**/coverage/**",
+        "**/logs",
+        "**/logs/**",
+        "**/*.log",
+        "**/npm-debug.log*",
+        "**/yarn-debug.log*",
+        "**/yarn-error.log*",
+        "**/lerna-debug.log*",
+        "**/report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json",
+        "**/pids",
+        "**/pids/**",
+        "**/*.pid",
+        "**/*.seed",
+        "**/*.pid.lock",
+        "**/lib-cov",
+        "**/lib-cov/**",
+        "**/coverage",
+        "**/*.lcov",
+        "**/.nyc_output",
+        "**/.nyc_output/**",
+        "**/.grunt",
+        "**/.grunt/**",
+        "**/bower_components",
+        "**/bower_components/**",
+        "**/.lock-wscript",
+        "**/.lock-wscript/**",
+        "**/build/Release",
+        "**/build/Release/**",
+        "**/jspm_packages/**",
+        "**/typings/**",
+        "**/*.tsbuildinfo",
+        "**/.npm",
+        "**/.npm/**",
+        "**/.eslintcache",
+        "**/.eslintcache/**",
+        "**/.rpt2_cache/**",
+        "**/.rts2_cache_cjs/**",
+        "**/.rts2_cache_es/**",
+        "**/.rts2_cache_umd/**",
+        "**/.node_repl_history",
+        "**/.node_repl_history/**",
+        "**/*.tgz",
+        "**/.yarn-integrity",
+        "**/.yarn-integrity/**",
+        "**/.env",
+        "**/.env/**",
+        "**/.env.test",
+        "**/.env.test/**",
+        "**/.cache",
+        "**/.cache/**",
+        "**/.next",
+        "**/.nuxt",
+        "**/.nuxt/**",
+        "**/dist",
+        "**/.vuepress/dist",
+        "**/.vuepress/dist/**",
+        "**/.serverless/**",
+        "**/.fusebox/**",
+        "**/.dynamodb/**",
+        "**/.tern-port",
+        "**/.tern-port/**",
+        "**/.vscode",
+        "**/.vscode/**",
+        "**/.aider*",
+        "**/data/**",
+        "**/.lib/data/**",
+        "**/*.backup",
+        "**/*.broken"
+      ],
+      "languages": [
+        "js",
+        "php",
+        "py",
+        "sh"
+      ],
+      "maxFileBytes": 2000000,
+      "includeNodeModulesTypes": true,
+      "packageJsonPath": null,
+      "tsconfigPath": null,
+      "workspaceGlobs": null
+    }
+  ],
+  "dbPath": "/home/ubuntu/sootio-stremio-addon/sdlmcp.sqlite",
+  "graphDatabase": {
+    "path": "/home/ubuntu/sootio-stremio-addon/sdl-mcp-graph.lbug"
+  },
+  "policy": {
+    "maxWindowLines": 180,
+    "maxWindowTokens": 1400,
+    "requireIdentifiers": true,
+    "allowBreakGlass": true
+  },
+  "redaction": {
+    "enabled": true,
+    "includeDefaults": true,
+    "patterns": []
+  },
+  "indexing": {
+    "concurrency": 8,
+    "enableFileWatching": true,
+    "maxWatchedFiles": 25000,
+    "engine": "rust",
+    "watchDebounceMs": 300
+  },
+  "liveIndex": {
+    "enabled": true,
+    "debounceMs": 75,
+    "idleCheckpointMs": 15000,
+    "maxDraftFiles": 200,
+    "reconcileConcurrency": 1,
+    "clusterRefreshThreshold": 25
+  },
+  "slice": {
+    "defaultMaxCards": 60,
+    "defaultMaxTokens": 12000,
+    "edgeWeights": {
+      "call": 1,
+      "import": 0.6,
+      "config": 0.8
+    }
+  }
+}
